@@ -1,0 +1,13 @@
+<!ELEMENT student (studentId, name, email, age, gpa, isActive, subjects)>
+<!ELEMENT studentId (#PCDATA)>
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT age (#PCDATA)>
+<!ELEMENT gpa (#PCDATA)>
+<!ELEMENT isActive (#PCDATA)>
+<!ELEMENT subjects (subject+)>
+<!ELEMENT subject (subjectName, grade, credits, semester)>
+<!ELEMENT subjectName (#PCDATA)>
+<!ELEMENT grade (#PCDATA)>
+<!ELEMENT credits (#PCDATA)>
+<!ELEMENT semester (#PCDATA)>
